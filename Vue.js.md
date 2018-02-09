@@ -11,4 +11,8 @@
 * https://ykloveyxk.github.io/2017/03/21/vue-login-通过一个项目带你走进vue全栈开发/
 * 樣板
   * http://element-cn.eleme.io/
-  * 
+
+## Node.js
+
+* [以Node应用为例谈如何管理Web应用的环境常量](http://blog.leapoahead.com/2015/09/04/managing-env-constants/)
+
