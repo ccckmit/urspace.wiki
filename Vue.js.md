@@ -17,6 +17,7 @@
   * 页面级别缓存(Page-level Caching)
   * https://ssr.vuejs.org/zh/caching.html
 * [教你如何编写Vue.js的单元测试](http://f2ex.cn/how-to-write-a-unit-test-for-vuejs/)
+* [使用Vue、Vuex、Immutable制作俄罗斯方块应用](http://f2ex.cn/vue-tetris/)
 
 ## Node.js
 
