@@ -16,6 +16,7 @@
 * https://www.nginx.com/blog/benefits-of-microcaching-nginx/
   * 页面级别缓存(Page-level Caching)
   * https://ssr.vuejs.org/zh/caching.html
+* [教你如何编写Vue.js的单元测试](http://f2ex.cn/how-to-write-a-unit-test-for-vuejs/)
 
 ## Node.js
 
