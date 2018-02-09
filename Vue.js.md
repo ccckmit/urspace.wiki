@@ -4,3 +4,5 @@
 * https://github.com/chrisvfritz/prerender-spa-plugin
 * https://vuejsdevelopers.com/2017/12/11/vue-ssr-router/
   * https://github.com/SantiagoGdaR/vue-server-render
+* axios 是一个 HTTP 客户端，可以向服务器和客户端都暴露相同的 API。
+  * https://github.com/axios/axios
