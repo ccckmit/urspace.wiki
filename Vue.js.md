@@ -7,3 +7,4 @@
 * axios 是一个 HTTP 客户端，可以向服务器和客户端都暴露相同的 API。
   * https://github.com/axios/axios
   * https://ykloveyxk.github.io/2017/02/25/axios全攻略/
+* https://ykloveyxk.github.io/2017/05/10/vue全栈开发部署你需要知道的一些事/
